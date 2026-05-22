@@ -1,0 +1,61 @@
+name = input("Enter your name: ")
+print("Welcome " + name)
+
+hrs = input("Enter Hours: ")
+rate_per_hour = input("Enter rate per hour: ")
+print ("Pay:", float(hrs)* float(rate_per_hour))
+
+hrs = input("Enter Hours: ")
+h = float(hrs)
+rate_per_hour = input("Enter rate per hour: ")
+r = float(rate_per_hour)
+if h < 40:
+    print (h*r)
+else:
+    print (((h - 40) * 1.5*r) + (40 * r))
+
+grade = input("Enter a score: ")
+g = float(grade)
+if g >= 0.9:
+    print ("A")
+elif g >= 0.8:
+    print ("B")
+elif g >= 0.7:
+    print ("C")
+elif g >= 0.6:
+    print ("D")
+elif g < 0.6:
+    print ("F")
+else:
+    print ("Error, score is not in range!")
+
+def computepay(h, r):
+    if h < 40:
+        print ("Pay", h*r)
+    else:
+        print ("Pay", ((h - 40) * 1.5*r) + (40 * r))
+    return 498.75
+h = float (input("Enter Hours: "))
+r = float (input("Enter rate per hour: "))
+
+computepay (h, r)
+
+largest = None
+smallest = None
+while True:
+    user_input = input("Enter a number: ")
+    if user_input == "done":
+        break
+    try:
+        fuser_input = int(user_input)
+    except:
+        print("Invalid input")
+        continue
+    if largest is None or fuser_input > largest:
+        largest = fuser_input
+    elif smallest is None or fuser_input < smallest:
+        smallest = fuser_input
+
+print("Maximum is", largest)
+print("Minimum is", smallest)
+ 
